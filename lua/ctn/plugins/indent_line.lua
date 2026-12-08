@@ -5,11 +5,20 @@ return {
 		vim.opt.list = true
 		vim.opt.listchars:append("space: ")
 		local highlight = {
-			"RainbowBlue", "RainbowCyan", "RainbowGreen",
-			"RainbowYellow", "RainbowOrange", "RainbowRed",
-			"RainbowRed", "RainbowRed", "RainbowRed",
-			"RainbowRed", "RainbowRed", "RainbowRed",
-			"RainbowRed", "RainbowRed",
+			"RainbowBlue",
+			"RainbowCyan",
+			"RainbowGreen",
+			"RainbowYellow",
+			"RainbowOrange",
+			"RainbowRed",
+			"RainbowRed",
+			"RainbowRed",
+			"RainbowRed",
+			"RainbowRed",
+			"RainbowRed",
+			"RainbowRed",
+			"RainbowRed",
+			"RainbowRed",
 		}
 		local selectHL = "SelectedHighLight"
 
@@ -26,12 +35,17 @@ return {
 		end)
 
 		local status, ibl = pcall(require, "ibl")
-		if not status then return end
+		if not status then
+			return
+		end
+
+		local chars =
+			{ "▎", "▎", "▍", "▍", "▌", "▌", "▋", "▋", "▊", "▊", "▉", "▉", "█", "█" }
 		ibl.setup({
 			scope = { highlight = selectHL },
 			indent = {
-				char = "|",
-				tab_char = { "▎", "▎", "▍", "▍", "▌", "▌", "▋", "▋", "▊", "▊", "▉", "▉", "█", "█" },
+				char = chars,
+				tab_char = chars,
 				highlight = highlight,
 			},
 		})
