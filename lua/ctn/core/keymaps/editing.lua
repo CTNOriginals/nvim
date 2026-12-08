@@ -11,3 +11,5 @@ vim.keymap.set("v", "<CM-k>", "Vykpv'<k", { desc = "Duplicate selection above" }
 vim.keymap.set("n", "<leader>v", "bve", { desc = "[v]issually select word" })
 vim.keymap.set("v", "<leader>v", "vbve", { desc = "Select word" })
 vim.keymap.set("i", "<C-e>", "<Esc>bvei", { desc = "Select word" })
+
+vim.keymap.set("n", "<leader>;", "A;<Esc>", { desc = "end of line [;]" })
