@@ -28,6 +28,13 @@ return {
 			local servers = {
 				gopls = {},
 				ts_ls = {},
+				zls = {
+					settings = {
+						zls = {
+							-- enable_build_on_save = true, -- build diagnostics on save
+						},
+					},
+				},
 				lua_ls = {
 					settings = {
 						Lua = {

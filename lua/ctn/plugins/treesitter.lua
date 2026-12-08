@@ -8,7 +8,7 @@ return {
 		pcall(function()
 			require("nvim-treesitter.install").ensure_installed({
 				"bash", "c", "diff", "html", "lua", "luadoc",
-				"markdown", "markdown_inline", "query", "vim", "vimdoc", "go",
+				"markdown", "markdown_inline", "query", "vim", "vimdoc", "go", "zig",
 			})
 		end)
 
